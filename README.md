@@ -1,12 +1,12 @@
 arch btw (hyprland btw)
 
-dots: [https://github.com/TogiFerretFerret/dotfiles/blob/main/README.md](https://github.com/TogiFerretFerret/dotfiles/blob/main/README.md)
+dots: [https://github.com/Riverxia/dotfiles/blob/main/README.md](https://github.com/Riverxia/dotfiles/blob/main/README.md)
 
 nvim for life
 
 contribution graph go brr
 
-![whee](https://github-act-graph.rodriaum.com/graph?username=TogiFerretFerret&bg_color=1B2B48&color=38b6ff&line=38b6ff&point=ffffff&area=true&hide_border=true)
+![whee](https://github-act-graph.rodriaum.com/graph?username=Riverxia&bg_color=1B2B48&color=38b6ff&line=38b6ff&point=ffffff&area=true&hide_border=true)
 
 
 there was that one day i had like 450 commits it was crazy bruh
@@ -18,7 +18,7 @@ founder of team chordjack
 
 
 i lost access to my cloudflare account :-( sad day
-new website url (temporary): [https://togiferretferret.github.io](https://togiferretferret.github.io)
+new website url (temporary): [https://riverxia.github.io](https://riverxia.github.io)
 
 
 go team chordjack!!!
